@@ -1,0 +1,16 @@
+{
+  "name": "telegram-progress-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot to track sets and suggest next repetitions (Node.js + Supabase + HF free)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.10.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
